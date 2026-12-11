@@ -1,3 +1,5 @@
+import './laser-cats.js';
+
 import {
   loadHeader,
   loadFooter,
